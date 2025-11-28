@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terima Kasih</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #47d7ff;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    .thanks {
+      background: white;
+      padding: 40px 60px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    h1 {
+      color: #28a745;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 12px 30px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+<div class="thanks">
+  <h1>Terima Kasih!</h1>
+  <p>Data anda telah berhasil disimpan.</p>
+  <button onclick="history.back()">Kembali ke Halaman Sebelumnya</button>
+</div>
+
+</body>
+</html>
